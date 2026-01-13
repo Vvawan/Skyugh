@@ -1,0 +1,7 @@
+<DATAtype!>
+<head> 
+    <title> gambar </title>
+</head>
+<body>
+    <img data-scr="pemandangan.jpg"alt="Foto Profil Saya" width="200">
+</body>
